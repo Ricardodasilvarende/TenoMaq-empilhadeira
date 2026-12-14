@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tenomaq Empilhadeiras | Locação, Venda e Manutenção</title>
+    <link rel="preconnect" href="https://googleapis.com" />
+    <link rel="preconnect" href="https://gstatic.com" crossorigin />
+    <link href="https://googleapis.com" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- Cabeçalho e Menu Responsivo -->
+    <header class="header" id="header">
+        <div class="container nav-container">
+            <a href="#inicio" class="brand">
+                <img src="./img/image_f9d5fbe0.jpg" alt="Logo Tenomaq Empilhadeiras" class="hero-logo-img" "brand-logo"
+                    width="120" height="120" fetchpriority="high" />
+                <div class="brand-text">
+                    <span class="brand-title">TENOMAQ</span>
+                    <span class="brand-sub">EMPILHADEIRAS</span>
+                </div>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" aria-label="Abrir Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="nav-menu" id="navMenu">
+                <a href="#inicio" class="nav-link">Início</a>
+                <a href="#servicos" class="nav-link">Serviços</a>
+                <a href="#frota" class="nav-link">Frota</a>
+                <a href="#sobre" class="nav-link">Sobre</a>
+                <a href="#contato" class="nav-link">Contato</a>
+                <button class="btn btn-primary btn-nav" data-modal="orcamentoModal">Solicitar Orçamento</button>
+            </nav>
+        </div>
+    </header>
+
+
+    <section class="hero" id="inicio">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <div class="hero-text">
+                <span class="badge">Força e Precisão Industrial</span>
+                <h1>Soluções Completas em <span>Empilhadeiras</span></h1>
+                <p>
+                    Locação, venda e manutenção preventiva e corretiva com atendimento ágil,
+                    peças de alta durabilidade e equipe técnica especializada.
+                </p>
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" data-modal="orcamentoModal">Pedir Orçamento Agora</button>
+                    <a href="#frota" class="btn btn-outline">Ver Equipamentos</a>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <img src="./img/image_f9d5fbe0.jpg" alt="Tenomaq Empilhadeiras " class="hero-logo-img" width="380"
+                    height="380" fetchpriority="high" />
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de Serviços -->
+    <section class=" section" id="servicos">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nossos Serviços</h2>
+                <p>Atendimento técnico sob medida para manter sua operação logística sem paradas.</p>
+            </div>
+
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-icon">🔧</div>
+                    <h3>Manutenção Preventiva e Corretiva</h3>
+                    <p>Diagnóstico completo, revisão hidráulica, elétrica, motor e transmissão com garantia
+                        técnica.</p>
+                    <button class="btn btn-card" data-service="Manutenção de Empilhadeira">Agendar
+                        Manutenção</button>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon">🏗️</div>
+                    <h3>Locação de Empilhadeiras</h3>
+                    <p>Planos diários, mensais ou anuais para empilhadeiras a gás (GLP), diesel e elétricas.</p>
+                    <button class="btn btn-card" data-service="Locação de Empilhadeira">Cotar Locação</button>
+                </div>
+
+                <div class="card">
+                    <div class="card-icon">⚙️</div>
+                    <h3>Venda de Máquinas e Peças</h3>
+                    <p>Equipamentos novos e seminovos revisados, além de peças de reposição multimarcas.</p>
+                    <button class="btn btn-card" data-service="Compra de Equipamento ou Peças">Consultar
+                        Catálogo</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção da Frota com Filtro Interativo -->
+    <section class="section section-dark" id="frota">
+        <div class="container">
+            <div class="section-header">
+                <h2>Nossa Frota</h2>
+                <p>Filtre por categoria e escolha o equipamento ideal para sua operação.</p>
+            </div>
+
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="todos">Todos</button>
+                <button class="filter-btn" data-filter="glp">Combustão (GLP)</button>
+                <button class="filter-btn" data-filter="eletrica">Elétricas</button>
+                <button class="filter-btn" data-filter="diesel">Diesel Pesada</button>
+            </div>
+
+            <div class="fleet-grid" id="fleetGrid">
+                <div class="fleet-card" data-category="glp">
+                    <span class="fleet-tag">GLP • 2.5 Ton</span>
+                    <h3>Empilhadeira GLP 2.500 kg</h3>
+                    <ul>
+                        <li>Torre Triplex até 4,8m</li>
+                        <li>Deslocador lateral incluso</li>
+                        <li>Ideal para galpões e docas</li>
+                    </ul>
+                    <button class="btn btn-primary full-width" data-service="Empilhadeira GLP 2.5 Ton">Solicitar
+                        Cotação</button>
+                </div>
+
+                <div class="fleet-card" data-category="eletrica">
+                    <span class="fleet-tag">Elétrica • 1.8 Ton</span>
+                    <h3>Empilhadeira Elétrica Retrátil</h3>
+                    <ul>
+                        <li>Zero emissão e baixo ruído</li>
+                        <li>Elevação até 7,5m</li>
+                        <li>Ideal para corredores estreitos</li>
+                    </ul>
+                    <button class="btn btn-primary full-width" data-service="Empilhadeira Elétrica Retrátil">Solicitar
+                        Cotação</button>
+                </div>
+
+                <div class="fleet-card" data-category="diesel">
+                    <span class="fleet-tag">Diesel • 5.0 Ton</span>
+                    <h3>Empilhadeira Diesel 5.000 kg</h3>
+                    <ul>
+                        <li>Alta robustez para pátios externos</li>
+                        <li>Pneus pneumáticos reforçados</li>
+                        <li>Torque elevado para cargas pesadas</li>
+                    </ul>
+                    <button class="btn btn-primary full-width" data-service="Empilhadeira Diesel 5.0 Ton">Solicitar
+                        Cotação</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção Sobre -->
+    <section class="section" id="sobre">
+        <div class="container about-grid">
+            <div class="about-info">
+                <h2>Por que escolher a Tenomaq?</h2>
+                <p>
+                    A <strong>Tenomaq Empilhadeiras</strong> une experiência técnica de oficina com agilidade comercial
+                    para garantir máxima disponibilidade das máquinas da sua empresa.
+                </p>
+                <div class="stats-row">
+                    <div class="stat-box">
+                        <strong>+10</strong>
+                        <span>Anos de Experiência</span>
+                    </div>
+                    <div class="stat-box">
+                        <strong>24h</strong>
+                        <span>Suporte Técnico Ágil</span>
+                    </div>
+                    <div class="stat-box">
+                        <strong>100%</strong>
+                        <span>Peças Certificadas</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-card" id="contato">
+                <h3>Fale Direto Conosco</h3>
+                <p>Preencha os dados abaixo ou chame no WhatsApp.</p>
+                <form id="contactForm">
+                    <input type="text" id="nome" placeholder="Seu Nome ou Empresa" required />
+                    <input type="tel" id="telefone" placeholder="Telefone / WhatsApp" required />
+                    <select id="assunto" required>
+                        <option value="">Selecione o Interesse</option>
+                        <option value="Locação de Empilhadeira">Locação de Empilhadeira</option>
+                        <option value="Manutenção / Assistência">Manutenção / Assistência</option>
+                        <option value="Compra de Equipamento">Compra de Equipamento</option>
+                        <option value="Peças de Reposição">Peças de Reposição</option>
+                    </select>
+                    <textarea id="mensagem" rows="3" placeholder="Descreva sua necessidade..." required></textarea>
+                    <button type="submit" class="btn btn-primary full-width">Enviar Mensagem</button>
+                </form>
+                <div id="formFeedback" class="feedback-msg"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p>&copy; <span id="currentYear"></span> <strong>TENOMAQ EMPILHADEIRAS</strong>. Todos os direitos
+                reservados.</p>
+            <div class="footer-actions">
+                <button class="btn-link" id="whatsappBtn">WhatsApp Comercial</button>
+                <button class="btn-link" id="backToTop">Voltar ao Topo ↑</button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botão Flutuante WhatsApp -->
+    <button class="whatsapp-float" id="whatsappFloat" title="Falar no WhatsApp">
+        💬 WhatsApp
+    </button>
+
+    <!-- Modal de Orçamento Rápido -->
+    <div class="modal" id="orcamentoModal">
+        <div class="modal-content">
+            <button class="modal-close" id="closeModal">&times;</button>
+            <h3>Solicitar Orçamento Rápido</h3>
+            <p id="modalSubtitle">Preencha os dados e nossa equipe responderá em instantes.</p>
+            <form id="modalForm">
+                <input type="text" id="modalNome" placeholder="Seu Nome" required />
+                <input type="tel" id="modalTel" placeholder="Seu WhatsApp (com DDD)" required />
+                <input type="text" id="modalServico" placeholder="Serviço ou Equipamento" readonly />
+                <button type="submit" class="btn btn-primary full-width">Enviar via WhatsApp</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
